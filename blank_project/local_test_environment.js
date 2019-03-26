@@ -10,21 +10,6 @@ class LocalTestEnvironment extends NodeEnvironment {
     }
 
     async setup() {
-        this.global.ArrayBuffer = ArrayBuffer;
-        this.global.DataView = DataView;
-
-        this.global.Uint8Array = Uint8Array;
-        this.global.Uint8ClampedArray = Uint8ClampedArray;
-        this.global.Uint16Array = Uint16Array;
-        this.global.Uint32Array = Uint32Array;
-        this.global.Int8Array = Int8Array;
-        this.global.Int16Array = Int16Array;
-        this.global.Int32Array = Int32Array;
-        this.global.Float32Array = Float32Array;
-        this.global.Float64Array = Float64Array;
-        this.global.Map = Map;
-        this.global.Set = Set;
-        this.global.Promise = Promise;
         this.global.nearlib = require('nearlib');
         this.global.nearlib.dev = require('nearlib/dev');
         this.global.window = {};
